@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JobConnect CRM</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>JobConnect CRM</h2>
+
+    <ul>
+        <li>🏠 Dashboard</li>
+        <li>💼 Jobs</li>
+        <li>🏢 Companies</li>
+        <li>📄 Applications</li>
+        <li>📅 Interviews</li>
+        <li>⚙️ Settings</li>
+    </ul>
+</div>
+
+<div class="main">
+
+    <h1>Dashboard</h1>
+
+    <div class="cards">
+
+        <div class="card">
+            <h2>120</h2>
+            <p>Total Jobs</p>
+        </div>
+
+        <div class="card">
+            <h2>35</h2>
+            <p>Applied</p>
+        </div>
+
+        <div class="card">
+            <h2>12</h2>
+            <p>Interviews</p>
+        </div>
+
+        <div class="card">
+            <h2>3</h2>
+            <p>Offers</p>
+        </div>
+
+    </div>
+
+    <div class="form-section">
+
+        <h2>Add Job Opportunity</h2>
+
+        <form id="jobForm">
+
+            <input type="text" placeholder="Job Title" required>
+
+            <input type="text" placeholder="Company Name" required>
+
+            <input type="text" placeholder="Location" required>
+
+            <input type="text" placeholder="Salary Package" required>
+
+            <select>
+                <option>Full-Time</option>
+                <option>Internship</option>
+                <option>Remote</option>
+            </select>
+
+            <button type="submit">Add Job</button>
+
+        </form>
+
+    </div>
+
+    <div class="table-section">
+
+        <h2>Recent Opportunities</h2>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Company</th>
+                    <th>Role</th>
+                    <th>Location</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody id="jobTable">
+
+                <tr>
+                    <td>Infosys</td>
+                    <td>Software Engineer</td>
+                    <td>Hyderabad</td>
+                    <td>Applied</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
